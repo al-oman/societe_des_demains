@@ -1,0 +1,31 @@
+code_mandat,client_nom,secteur,ville,titre,type_mandat,statut,montant_total_ht,devise,date_soumission,responsable
+M-2025-001,Boréal Technologies,Technologie,Montréal,Refonte de la plateforme client,Développement,Gagné,84500.00,CAD,2025-01-14,Alexandre Tremblay
+M-2025-002,Clinique Saint-Denis,Santé,Montréal,Audit des processus administratifs,Audit,Terminé,22000.00,CAD,2025-01-22,Marie-Pier Gagnon
+M-2025-003,Fonderie Lachance,Manufacturier,Trois-Rivières,Optimisation de la chaîne de production,Conseil,Perdu,156000.00,CAD,2025-02-03,Alexandre Tremblay
+M-2025-004,Institut Nord-Sud,Éducation,Québec,Formation en gestion du changement,Formation,Gagné,18750.00,CAD,2025-02-11,Sophie Bergeron
+M-2025-005,Groupe Méridien,Finance,Laval,Stratégie de transformation numérique,Conseil,En cours,240000.00,CAD,2025-02-19,Julien Côté
+M-2025-006,Maison de la Culture Rive-Sud,Culture,Longueuil,Plan de développement des publics,Accompagnement,Terminé,31200.00,CAD,2025-03-02,Sophie Bergeron
+M-2025-007,Atelier Dufresne,Commerce de détail,Sherbrooke,Refonte de l'image de marque,Conseil,Gagné,45000.00,CAD,2025-03-15,Marie-Pier Gagnon
+M-2025-008,Coopérative Verte,OBNL,Gatineau,Diagnostic organisationnel,Audit,Perdu,27500.00,CAD,2025-03-27,Julien Côté
+M-2025-009,Boréal Technologies,Technologie,Montréal,Migration vers l'infonuagique,Développement,En cours,112000.00,CAD,2025-04-08,Alexandre Tremblay
+M-2025-010,Transport Beauchemin,Manufacturier,Drummondville,Implantation d'un tableau de bord,Développement,Gagné,67800.00,CAD,2025-04-16,Nadia Lefebvre
+M-2025-011,Clinique Saint-Denis,Santé,Montréal,Formation des équipes de première ligne,Formation,Terminé,14300.00,CAD,2025-04-24,Sophie Bergeron
+M-2025-012,Éditions Lumière,Culture,Québec,Étude de marché numérique,Conseil,Soumis,38900.00,CAD,2025-05-05,Marie-Pier Gagnon
+M-2025-013,Groupe Méridien,Finance,Laval,Révision de la gouvernance,Audit,En cours,95000.00,CAD,2025-05-13,Julien Côté
+M-2025-014,Serres Bellechasse,Manufacturier,Lévis,Automatisation des opérations,Développement,Gagné,73400.00,CAD,2025-05-21,Nadia Lefebvre
+M-2025-015,Institut Nord-Sud,Éducation,Québec,Accompagnement stratégique 2026,Accompagnement,En cours,58000.00,CAD,2025-06-02,Alexandre Tremblay
+M-2025-016,Réseau Solidaire,OBNL,Montréal,Refonte du modèle de financement,Conseil,Soumis,42600.00,CAD,2025-06-11,Sophie Bergeron
+M-2025-017,Atelier Dufresne,Commerce de détail,Sherbrooke,Déploiement du commerce en ligne,Développement,Gagné,89200.00,CAD,2025-06-19,Nadia Lefebvre
+M-2025-018,Laboratoires Vaudreuil,Santé,Vaudreuil-Dorion,Conformité réglementaire,Audit,Terminé,51500.00,CAD,2025-06-27,Julien Côté
+M-2025-019,Boréal Technologies,Technologie,Montréal,Formation DevOps interne,Formation,Perdu,16800.00,CAD,2025-07-07,Marie-Pier Gagnon
+M-2025-020,Transport Beauchemin,Manufacturier,Drummondville,Optimisation logistique phase 2,Conseil,En cours,128500.00,CAD,2025-07-15,Alexandre Tremblay
+M-2025-021,Coopérative Verte,OBNL,Gatineau,Plan de transition écologique,Accompagnement,Gagné,34700.00,CAD,2025-07-23,Sophie Bergeron
+M-2025-022,Éditions Lumière,Culture,Québec,Refonte éditoriale numérique,Développement,Soumis,62300.00,CAD,2025-08-04,Nadia Lefebvre
+M-2025-023,Groupe Méridien,Finance,Laval,Formation en analyse de risque,Formation,Terminé,21900.00,CAD,2025-08-12,Marie-Pier Gagnon
+M-2025-024,Serres Bellechasse,Manufacturier,Lévis,Diagnostic énergétique,Audit,Prospect,29400.00,CAD,2025-08-20,Julien Côté
+M-2025-025,Maison de la Culture Rive-Sud,Culture,Longueuil,Programmation pluriannuelle,Conseil,En cours,47800.00,CAD,2025-09-01,Sophie Bergeron
+M-2025-026,Laboratoires Vaudreuil,Santé,Vaudreuil-Dorion,Système de suivi qualité,Développement,Gagné,103600.00,CAD,2025-09-09,Nadia Lefebvre
+M-2025-027,Réseau Solidaire,OBNL,Montréal,Formation en gouvernance associative,Formation,Prospect,12500.00,CAD,2025-09-17,Alexandre Tremblay
+M-2025-028,Fonderie Lachance,Manufacturier,Trois-Rivières,Modernisation des équipements,Conseil,Soumis,187000.00,CAD,2025-09-25,Julien Côté
+M-2025-029,Institut Nord-Sud,Éducation,Québec,Audit des programmes,Audit,Prospect,33200.00,CAD,2025-10-06,Marie-Pier Gagnon
+M-2025-030,Atelier Dufresne,Commerce de détail,Sherbrooke,Accompagnement à l'expansion,Accompagnement,Prospect,55000.00,CAD,2025-10-14,Sophie Bergeron

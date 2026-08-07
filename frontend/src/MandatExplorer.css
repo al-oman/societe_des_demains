@@ -1,0 +1,283 @@
+.explorer {
+  width: 100%;
+  max-width: 900px;
+  margin: 1.5rem auto 2rem;
+  padding: 0 20px;
+  box-sizing: border-box;
+  text-align: left;
+  /* never let a child (the table) stretch this past the viewport */
+  min-width: 0;
+}
+
+/* --- filters --- */
+.filters {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.combobox {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1 1 0;
+  min-width: 10rem;
+}
+
+.combobox label {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.combobox input {
+  padding: 0.5rem 0.65rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+  font-size: 0.95rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.combobox input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.combobox input:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.options {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  margin: 0.25rem 0 0;
+  padding: 0.25rem;
+  list-style: none;
+  max-height: 15rem;
+  overflow-y: auto;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  box-shadow: var(--shadow);
+}
+
+.options li {
+  padding: 0.4rem 0.55rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: var(--text-h);
+}
+
+.options li:hover {
+  background: var(--accent-bg);
+}
+
+.options li.none {
+  opacity: 0.55;
+  cursor: default;
+  color: var(--text);
+}
+
+/* --- selection chips --- */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.chips button {
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.chips button:hover {
+  border-color: var(--accent);
+}
+
+.chips .reset {
+  border-style: dashed;
+  border-color: var(--border);
+  background: transparent;
+  color: var(--text);
+}
+
+/* --- table --- */
+.summary {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  margin: 0 0 0.5rem;
+}
+
+/* the scroll container: keeps the table inside the viewport on both axes */
+.table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow: auto;
+  max-height: 55vh;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+
+table {
+  width: 100%;
+  /* below this the columns crush, so the wrapper scrolls instead */
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+th:hover {
+  color: var(--accent);
+}
+
+.arrow {
+  margin-left: 0.35rem;
+  font-size: 0.7rem;
+  opacity: 0.5;
+}
+
+td.num,
+th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* the mandate code must never wrap into M-/2025-/001 */
+th:first-child,
+td:first-child {
+  white-space: nowrap;
+}
+
+td.titre {
+  min-width: 12rem;
+}
+
+.statut {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  background: var(--code-bg);
+  color: var(--text-h);
+  white-space: nowrap;
+}
+
+.s-Gagné {
+  background: rgba(40, 167, 69, 0.25);
+}
+.s-Perdu {
+  background: rgba(220, 53, 69, 0.25);
+}
+.s-En-cours {
+  background: rgba(0, 123, 255, 0.25);
+}
+.s-Soumis {
+  background: rgba(255, 193, 7, 0.28);
+}
+.s-Prospect {
+  background: rgba(156, 39, 176, 0.25);
+}
+.s-Terminé {
+  background: rgba(96, 125, 139, 0.3);
+}
+
+/* --- loading --- */
+.skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.skeleton .bar {
+  height: 2.1rem;
+  border-radius: 6px;
+  background: linear-gradient(
+    90deg,
+    var(--code-bg) 25%,
+    var(--social-bg) 50%,
+    var(--code-bg) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton .bar {
+    animation: none;
+  }
+}
+
+.hint,
+.error {
+  opacity: 0.75;
+  font-style: italic;
+}
+
+/* --- narrow screens --- */
+@media (max-width: 700px) {
+  .explorer {
+    padding: 0 16px;
+  }
+
+  .filters {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .table-wrap {
+    /* leaves room for the header above it */
+    max-height: 60vh;
+  }
+}
